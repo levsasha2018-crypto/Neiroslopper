@@ -1,0 +1,4 @@
+pyserial==3.5
+svgelements==1.9.6
+PyYAML==6.0.3
+scipy>=1.15,<2
